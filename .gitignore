@@ -1,0 +1,15 @@
+## Build output
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Config cá nhân lúc test local (không nên commit)
+*.local.json
